@@ -1,7 +1,7 @@
 Hello! Hadi! Guten tag!, Bonjour!, Hola!, مرحبا!, Xin chào!, Annyeong! Hujambo!, Konnichiwa! 你好!.....
 
 ## Overview
-This Wiki is dedicated to visualizations created for humanitarian planning. 
+This Wiki is dedicated to visualizations created for humanitarian planning by UGA CVIOG ITOS and humanitarian teams, as generously supported by the American People through the United States Agency for International Development. 
 
 For ways to describe situations and aspects of communities that may help determine needs and appropriate remediation in responses, there are datasets, resources and platforms available help.
 
