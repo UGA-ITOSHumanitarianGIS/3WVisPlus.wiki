@@ -66,7 +66,7 @@ Here is how to add DEEP data into Qlik (assumes the [quick start template](https
 **Name:** <enter the connection name> **_suggestion:** DEEP Analysis Frameworks_
 
 
-6. Click Create. The dialog will disappear and the once the connection is made, a Response window shows the response details. The data is not added yet. 
+6. Click Create. The dialog will disappear and once the connection is made, a Response window shows the response details. The data is not added yet. 
 
 7. In the Tables list on the Response window, click the list of tables to add, for example, root and results, which you may have to expand as with a tree view.
 
